@@ -1,18 +1,23 @@
 # Code Nexus — Public Edition
 
-This repository is the distribution and support home for Code Nexus Public Edition.
+This repository is the distribution and support home for Code Nexus Public Edition, a Windows AI companion application for CODE27 users, including Kick and Twitch streamers.
 
-## Release status
+## Tester release
 
-The first approved tester release will be **v1.0.0**. No public release or installer is available here yet. Internal development build numbers are not public release versions.
+The first tester release is **v1.0.0**. This is an early testing phase, not the wider CODE27 Workshop Hub launch. Some integrations and edge cases still require tester feedback.
 
-## Distribution
+## Download and updates
 
-Approved Windows installers, release notes, integrity verification files and public update metadata will be made available through GitHub Releases once packaging and acceptance are complete. The repository is private during preparation. Access and update delivery will be configured before tester distribution.
+- [GitHub Releases](https://github.com/franbisco/Code-Nexus-Releases/releases)
+- [Windows installer v1.0.0](https://github.com/franbisco/Code-Nexus-Releases/releases/download/v1.0.0/CodeNexus_Public_Setup-1.0.0.exe) (available once the release is published)
+- [Quick start](docs/QUICK_START.md)
+- [Twitch setup](docs/TWITCH_SETUP.md)
+
+Install once, then use the in-app Updates menu for subsequent approved releases. Updates use signed metadata and installer integrity checks. A GitHub account is not required to download published installers.
 
 ## Feedback
 
-Use Issues when tester reporting is enabled. Include the installed version, Windows version, steps to reproduce, expected and actual behavior, and relevant redacted diagnostics. Never include credentials, tokens, personal conversation history or private account information.
+Use Issues to report problems. Include the installed version, Windows version, steps to reproduce, expected and actual behavior, and relevant redacted diagnostics. Never include credentials, tokens, personal conversation history or private account information.
 
 ## Scope
 
