@@ -2,14 +2,15 @@
 
 This repository is the distribution and support home for Code Nexus Public Edition, a Windows AI companion application for CODE27 users, including Kick and Twitch streamers.
 
-## Tester release
+## Current public release
 
-The first tester release is **v1.0.0**. This is an early testing phase, not the wider CODE27 Workshop Hub launch. Some integrations and edge cases still require tester feedback.
+**v1.0.6 — Ocean & Sakura** launched on the CodieHub Workshop on 18 December 2026. Code Nexus is an independent community project, not an official CODE27 application. Community feedback is welcome; compatibility and performance may vary by device, model and PC.
 
 ## Download and updates
 
 - [GitHub Releases](https://github.com/franbisco/Code-Nexus-Releases/releases)
-- [Windows installer v1.0.0](https://github.com/franbisco/Code-Nexus-Releases/releases/download/v1.0.0/CodeNexus_Public_Setup-1.0.0.exe) (available once the release is published)
+- [Windows installer v1.0.6](https://github.com/franbisco/Code-Nexus-Releases/releases/download/v1.0.6/CodeNexus_Public_Setup-1.0.6.exe)
+- [CodieHub Workshop](https://codiehub.com/en/workshop/works/323c10d7-a992-4b6e-9e91-71e90934f2b2)
 - [Quick start](docs/QUICK_START.md)
 - [Twitch setup](docs/TWITCH_SETUP.md)
 
